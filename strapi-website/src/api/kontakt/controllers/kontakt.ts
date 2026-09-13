@@ -72,8 +72,8 @@ export default {
         board: 'vorstand@stuk-leipzig.de',
         join: 'mitgliederwerbung@stuk-leipzig.de',
         awareness: 'awareness@stuk-leipzig.de',
-        // Vor-Anmeldung 30. Geburtstag – vorerst zu Testzwecken an den Vorstand
-        bday30: 'vorstand@stuk-leipzig.de',
+        // Vor-Anmeldung 30. Geburtstag
+        bday30: 'Vereinsleben@stuk-leipzig.de',
       };
 
       // const emailRecipients = {
@@ -217,7 +217,7 @@ export default {
 <strong>Plant teilzunehmen:</strong> ${data.planToAttend ? 'Ja' : 'Nein'}<br>
 <strong>Mitgliedschaft:</strong> ${membershipLine}</p>
 <hr>
-<p><em>HINWEIS: Vor-Anmeldung über die Seite /einladung-30-bday. Empfänger aktuell zu Testzwecken: vorstand@stuk-leipzig.de.</em></p>
+<p><em>HINWEIS: Vor-Anmeldung über die Seite /einladung-30-bday.</em></p>
           `;
           break;
         }

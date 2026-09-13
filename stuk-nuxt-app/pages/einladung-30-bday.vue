@@ -8,8 +8,7 @@
         <p class="message">
           Der StuK wird 30! Damit wir dich zur großen Geburtstagsfeier einladen können und
           gleich einen Überblick haben, wer dabei ist, trag dich hier ganz unkompliziert
-          vorab ein. Egal ob (ehemaliges) Mitglied oder Freund:in des Clubs – wir freuen uns
-          auf dich!
+          vorab ein. Gebt den Link gern weiter an andere ehemalige StuKis, die du noch kennst, da wir nicht mehr alle Mailadressen haben.
         </p>
 
         <!-- Link zum Bilder-Upload -->
@@ -93,7 +92,7 @@
                 Ich bin damit einverstanden, dass meine hier angegebenen Daten zum Zweck der
                 Organisation der 30-Jahr-Feier gespeichert und verarbeitet werden. Die Daten
                 werden nicht an Dritte weitergegeben und können jederzeit durch eine formlose
-                Nachricht an <a href="mailto:vorstand@stuk-leipzig.de">vorstand@stuk-leipzig.de</a>
+                Nachricht an <a href="mailto:Vereinsleben@stuk-leipzig.de">Vereinsleben@stuk-leipzig.de</a>
                 gelöscht werden. Weitere Informationen findest du in unserer
                 <NuxtLink to="/datenschutz" style="color:var(--brand-red)">Datenschutzerklärung</NuxtLink>.
               </span>
@@ -157,8 +156,7 @@ const config = useRuntimeConfig()
 const strapiUrl = config.public.strapiUrl
 const emailToken = config.public.emailStrapiToken
 
-// TODO: Hier den echten Upload-Link (z.B. Cloud-Ordner) eintragen
-const uploadLink = 'https://cloud.stuk-leipzig.de/'
+const uploadLink = 'https://cloud.stuk-leipzig.de/s/ZKpJ5X6cn3LMJbG'
 
 // Form data
 const formData = ref({
@@ -281,7 +279,7 @@ async function submitForm() {
 
     showErrorNotification(
       'Fehler beim Senden',
-      'Die Vor-Anmeldung konnte nicht versendet werden. Bitte versuche es später erneut oder schreib uns direkt an vorstand@stuk-leipzig.de.'
+      'Die Vor-Anmeldung konnte nicht versendet werden. Bitte versuche es später erneut oder schreib uns direkt an Vereinsleben@stuk-leipzig.de.'
     )
   } finally {
     isSubmitting.value = false
