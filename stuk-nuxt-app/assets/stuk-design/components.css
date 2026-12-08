@@ -24,13 +24,13 @@
   cursor: pointer;
 }
 
-/* Transparente Variante (sekundär) */
+/* Transparente Variante (sekundär).
+   Behält bewusst Schatten + Text-Schatten der .btn-Basis
+   (so wie im Original-Theme). */
 .btn.ghost {
   background: transparent;
   color: var(--text);
   border-color: var(--border-strong);
-  box-shadow: none;
-  text-shadow: none;
 }
 
 /* Solide Markenfarbe (z.B. bestätigende Aktion) */

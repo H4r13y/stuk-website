@@ -88,7 +88,7 @@ export default defineNuxtConfig({
   },
 
   css: [
-    '~/assets/css/stuk-theme.css',
-    '~/assets/css/date-badge.css',
+    // Gemeinsames StuK Design-System (Tokens + Base + Layout + Components)
+    '~/assets/stuk-design/index.css',
   ],
 })

@@ -2,7 +2,9 @@
 
 Die gemeinsame CSS-Design-Sprache für alle StuK-Projekte. Reines, framework-unabhängiges CSS – nutzbar in Nuxt, Vite/React, plain HTML oder jedem anderen Setup.
 
-Extrahiert aus `stuk-nuxt-app` (`assets/css/stuk-theme.css` + `date-badge.css`) und in saubere Schichten zerlegt.
+> **Kanonische Quelle.** Dieser Ordner (`stuk-nuxt-app/assets/stuk-design/`) ist die Single Source of Truth. Die StuK-Website bindet ihn direkt über `nuxt.config.ts` ein (`css: ['~/assets/stuk-design/index.css']`). Andere Repos übernehmen das Design-System, indem sie diesen Ordner kopieren (oder ihn später als Git-Submodule / npm-Paket einbinden).
+
+Extrahiert aus dem ehemaligen `assets/css/stuk-theme.css` + `date-badge.css` und in saubere Schichten zerlegt.
 
 ## Dateien
 
