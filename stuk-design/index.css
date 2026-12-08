@@ -1,0 +1,20 @@
+/* ============================================================
+   StuK Design System – Entry Point
+   ------------------------------------------------------------
+   Bindet das komplette Design-System in der richtigen
+   Reihenfolge ein. In den meisten Repos genügt es, nur
+   diese Datei zu importieren:
+
+       @import 'stuk-design/index.css';
+
+   Reihenfolge ist bewusst gewählt (Kaskade):
+   1. tokens     – Variablen (keine Ausgabe)
+   2. base       – Reset + Grundelemente
+   3. layout     – Seitengerüst, Header, Footer
+   4. components – wiederverwendbare UI-Primitive
+   ============================================================ */
+
+@import './tokens.css';
+@import './base.css';
+@import './layout.css';
+@import './components.css';
