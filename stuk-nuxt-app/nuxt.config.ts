@@ -89,6 +89,7 @@ export default defineNuxtConfig({
 
   css: [
     // Gemeinsames StuK Design-System (Tokens + Base + Layout + Components)
-    '~/assets/stuk-design/index.css',
+    // aus der zentralen UI-Bibliothek @stuk/ui statt aus einer lokalen Kopie.
+    '@stuk/ui/index.css',
   ],
 })
